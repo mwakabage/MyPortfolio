@@ -245,6 +245,11 @@
 
 .skills-group {
     margin-bottom: 25px;
+    width: 220px;
+    padding: 20px;
+    border-radius: 10px;
+    position:relative;
+    box-shadow: 0 10px 20px rgba(92, 85, 85, 0.2),inset -5px 0 10px rgba(0,0,0,0.1);
 }
 .skills-main{
     display: flex;
@@ -260,7 +265,7 @@
 }
 
 .skills-group ul {
-    list-style: none;
+    
     padding-left: 0;
 }
 
@@ -432,12 +437,7 @@
     flex: 1 1 auto;
     min-width: 0;
 }
-.navbar .head {
-     font-size: 15px;
-     margin-left: 15px;
-     cursor: pointer;
-     
-}
+
 
 .navbar .ul li a:hover,
 .navbar .ul li a.active {
@@ -454,11 +454,58 @@
     transform: translateY(0);
 }
 
-
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
 @media (max-width: 768px) {
     .navbar .ul li a {
         flex-direction: column;
         align-items: center;
         
     }
+}
+@media (max-width: 768px) {
+    .navbar .ul {
+        position: absolute;
+        left: 0;
+        top: 37px;
+        right: auto;
+        width: 240px;
+        background-color: #4a84da;
+        flex-direction: column;
+        transform: translateX(-33%);
+        transition: transform 0.3s ease;
+        display: none; 
+    }
+  
+    .navbar li {
+        text-align: center;
+    }
+
+    button .hamburger {
+        display: block;
+        background: #4a84da;
+    }
+    button{
+        background: #4a84da;
+        border: #0d5ed8;;
+    }
+    button:hover{
+        opacity: 0.5;
+    }
+.navbar .head {
+     font-size: 20px;
+     margin-left: 40%;
+     font-style: italic;
+     
+}
+    .ul.active {
+        display: flex; 
+    }
+    .ul.open{
+        display: flex;
+    }
+   
 }

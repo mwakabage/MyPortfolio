@@ -79,3 +79,16 @@ document.getElementById("contactForm").addEventListener("submit", function(e) {
     window.open(whatsappURL, "_blank");
 });
 
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementsByClassName('ul');
+
+hamburger.addEventListener('click', () => {
+    ul.classList.toggle('active');
+});
+    const hambu = document.querySelector("button");
+
+    const navlinks = document.querySelector(".ul");
+
+    hambu.addEventListener("click",()=>{
+        navlinks.classList.toggle("open");
+    });
