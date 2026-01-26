@@ -455,11 +455,7 @@
     transform: translateY(0);
 }
 
-.hamburger {
-    display: none;
-    font-size: 28px;
-    cursor: pointer;
-}
+
 @media (max-width: 768px) {
     .navbar .ul li a {
         flex-direction: column;
@@ -488,6 +484,8 @@
     button .hamburger {
         display: block;
         background: #4a84da;
+        font-size: 28px;
+        cursor: pointer;
     }
     button{
         background: #4a84da;
