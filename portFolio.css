@@ -248,7 +248,7 @@
     width: 220px;
     padding: 20px;
     border-radius: 10px;
-    position:relative;
+    flex-wrap: wrap;
     box-shadow: 0 10px 20px rgba(92, 85, 85, 0.2),inset -5px 0 10px rgba(0,0,0,0.1);
 }
 .skills-main{
